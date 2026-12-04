@@ -1,10 +1,28 @@
 # Trees in Action
 
-Interactive demos for part 2 of the Introduction to Discrete Mathematics presentation on trees: applications (binary search, decision, game and expression trees) and tree search (DFS, BFS, and the A → G network problem).
+**Live:** [application-of-trees.netlify.app](https://application-of-trees.netlify.app)
 
-The page is laid out like a metro line: each station is one demo, in the same order as the slides.
+I built this site for my part of our Introduction to Discrete Mathematics presentation on trees. My section covers two things: where trees show up in practice (binary search, decision, game and expression trees) and how we search them (DFS, BFS, and the A → G network problem).
 
-## Run it
+Instead of drawing every step on static slides, I wanted to walk through each idea live in class. So I laid the page out like a metro line: each station is one demo, in the same order as my slides.
+
+It's built with Next.js and deployed on Netlify as a static site.
+
+## The stations
+
+| # | Station | 
+| --- | --- |
+| 1 | Binary search |
+| 2 | Decision tree | 
+| 3 | Game tree |
+| 4 | Expression tree | 
+| 5 | DFS · BFS |
+| 6 | Network A → G |
+
+You can link straight to any station, e.g. [`/#network`](https://application-of-trees.netlify.app/#network).
+
+
+## Run it locally
 
 ```bash
 npm install
@@ -12,18 +30,6 @@ npm run dev
 ```
 
 Then open http://localhost:3000.
-
-## Keys while presenting
-
-| Key | Does |
-| --- | --- |
-| 1–6, N / P | Change station |
-| → or space | Next step |
-| ← | Back one step |
-| R | Reset the demo |
-| ↓ / ↑ / Enter | Binary search: lower / higher / got it |
-
-You can also link straight to a station, e.g. `/#network`.
 
 ## Where things are
 
